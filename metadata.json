@@ -1,0 +1,5 @@
+{
+  "name": "LEARNABLE",
+  "description": "An adaptive, multi-sensory learning platform for neurodivergent students. Upload a PDF to get bite-sized summaries, flashcards, and gamified quizzes.",
+  "requestFramePermissions": []
+}
